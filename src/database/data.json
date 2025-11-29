@@ -1,0 +1,75 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@warehouse.com",
+      "password": "$2b$10$fLD3WgZ4vrShoKLUc5p./.Gr/R2Ixo7ZNiEA5vFAAsG5o81QWH9kO",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Staff User",
+      "email": "staff@warehouse.com",
+      "password": "$2b$10$fLD3WgZ4vrShoKLUc5p./.Gr/R2Ixo7ZNiEA5vFAAsG5o81QWH9kO",
+      "role": "staff"
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 999.99,
+      "category": "Electronics",
+      "vendor_id": 1,
+      "stock": 50,
+      "description": "High-performance laptop",
+      "createdAt": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Office Chair",
+      "price": 199.99,
+      "category": "Furniture",
+      "vendor_id": 1,
+      "stock": 30,
+      "description": "Ergonomic office chair",
+      "createdAt": "2025-11-28T00:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Desk Lamp",
+      "price": 49.99,
+      "category": "Lighting",
+      "vendor_id": 2,
+      "stock": 100,
+      "description": "LED desk lamp",
+      "createdAt": "2025-11-28T00:00:00.000Z"
+    }
+  ],
+  "vendors": [
+    {
+      "id": 1,
+      "name": "Main Warehouse",
+      "contact_email": "main@warehouse.com",
+      "contact_phone": "555-0100",
+      "address": "123 Main St, City, State 12345"
+    },
+    {
+      "id": 2,
+      "name": "Secondary Warehouse",
+      "contact_email": "secondary@warehouse.com",
+      "contact_phone": "555-0200",
+      "address": "456 Second Ave, City, State 12345"
+    },
+    {
+      "id": 3,
+      "name": "Apple Inc",
+      "contact_email": "contact@appleinc.com",
+      "phone": "+1-555-03421",
+      "address": "California ",
+      "createdAt": "2025-11-29T02:57:12.753Z"
+    }
+  ],
+  "stockLogs": []
+}
